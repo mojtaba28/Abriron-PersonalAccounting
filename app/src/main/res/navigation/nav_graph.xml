@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/transactionListFragment">
+
+    <fragment
+        android:id="@+id/transactionListFragment"
+        android:name="com.example.accounting.feature.transactions.TransactionListFragment"
+        android:label="تراکنش‌ها"
+        tools:layout="@layout/fragment_transaction_list" />
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.example.accounting.feature.reports.ReportsFragment"
+        android:label="گزارش‌ها"
+        tools:layout="@layout/fragment_reports" />
+
+</navigation>
