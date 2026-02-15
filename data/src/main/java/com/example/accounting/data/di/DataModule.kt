@@ -47,6 +47,18 @@ object DataModule {
     fun provideTransactionRepository(dao: TransactionDao): TransactionRepository =
         TransactionRepositoryImpl(dao)
 
-    // Note: I should add implementations for other repositories as well
-    // For brevity, I'll only implement TransactionRepository for now in the demo
+    @Provides
+    @Singleton
+    fun provideAccountRepository(dao: AccountDao): AccountRepository =
+        AccountRepositoryImpl(dao)
+
+    @Provides
+    @Singleton
+    fun provideContactRepository(dao: ContactDao): ContactRepository =
+        ContactRepositoryImpl(dao)
+
+    @Provides
+    @Singleton
+    fun provideCategoryRepository(dao: CategoryDao): CategoryRepository =
+        CategoryRepositoryImpl(dao)
 }
